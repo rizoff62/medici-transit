@@ -1,0 +1,11 @@
+{
+  "name": "Medici – транзити",
+  "short_name": "Medici",
+  "description": "Отмятане на карти по транзити",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#172033",
+  "lang": "bg",
+  "icons": []
+}

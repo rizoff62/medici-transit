@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172033">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Medici – транзити</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">MEDICI <span>ТРАНЗИТИ</span></div>
+    <div class="progress"><strong id="count">0 / 36</strong><span>изпълнени</span></div>
+    <div class="track"><div id="bar"></div></div>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <button id="scanBtn" class="primary">Сканирай QR</button>
+      <button id="resetBtn" class="quiet">Нулирай отметките</button>
+    </section>
+
+    <section id="scanner" class="scanner hidden">
+      <video id="video" playsinline></video>
+      <p id="scanMessage">Насочи камерата към QR кода.</p>
+      <button id="stopScan" class="quiet">Затвори скенера</button>
+    </section>
+
+    <section class="paste">
+      <label for="chainInput">Или постави верига</label>
+      <textarea id="chainInput" rows="3" spellcheck="false" placeholder="Постави текста на веригата тук…"></textarea>
+      <button id="loadBtn">Зареди веригата</button>
+    </section>
+
+    <div class="hint">Докосни карта, за да я отбележиш. Докосни отново, за да отмениш отметката.</div>
+    <section id="transits" aria-label="Транзити"></section>
+  </main>
+
+  <footer>Отметките се запазват автоматично на това устройство.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
